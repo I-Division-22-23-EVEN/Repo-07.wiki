@@ -7,4 +7,4 @@
 |3|Sindhu S Hurakadli|https://youtu.be/Oll1xT5uJU8|Paper counting machine, automatic and accurate counting paper sheet|
 |3|Sindhu S Hurakadli|https://pin.it/6eFPjMG|YUCHENGTECH Automatic Seed Counting Machine LED Counter for Various Shapes S/M/L Seeds (Sly-C, 220V)|
 |4|Swaroop N Udasi|https://youtu.be/f9Av35Q009Q|Automatic pill counter machine prototype|
-|4|Swaroop N Udasi||
+|4|Swaroop N Udasi|https://www.robrosystems.com/solutions/kiara-counting-systems|Automatic counting machine using cameras(vision)|
