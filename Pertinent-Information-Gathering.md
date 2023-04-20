@@ -2,8 +2,9 @@
 |-----|----|-----|-----------------|
 |1|V S Nandana|https://youtu.be/oaKVbeVkE30|Automatic counting machine using calculator|
 |1|V S Nandana|https://pin.it/UQqx6QM|Coin counter machine|
-|2|Harshit Kadam|1. https://www.youtube.com/watch?v=rjWfIiaOFR4|carry gear mechanism used in mechanical counters|
+|2|Harshit Kadam|1. https://www.youtube.com/watch?v=rjWfIiaOFR4|Carry gear mechanism used in mechanical counters|
 |||2. https://circuitdigest.com/microcontroller-projects/arduino-currency-counter-using-ir-and-color-sensor|Arduino Currency Counter using IR and Color Sensor|
 |3|Sindhu S Hurakadli|https://youtu.be/Oll1xT5uJU8|Paper counting machine, automatic and accurate counting paper sheet|
 |3|Sindhu S Hurakadli|https://pin.it/6eFPjMG|YUCHENGTECH Automatic Seed Counting Machine LED Counter for Various Shapes S/M/L Seeds (Sly-C, 220V)|
- 
+|4|Swaroop N Udasi|https://youtu.be/f9Av35Q009Q|Automatic pill counter machine prototype|
+|4|Swaroop N Udasi||
