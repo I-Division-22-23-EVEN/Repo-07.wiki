@@ -27,7 +27,7 @@ There is need to design and develop the mechanical counter machine to show the n
 |1|Weight of the machine|Lightweight and portable|
 |2|Cost|Machine should be built with minimum budget|
 |3|Notify after one cycle|Alarm|
-|4|No of operations|Should work until turned off|
+|4|Working time|Should work until turned off|
 |5|Working|Automatic|
 
 ## 1.3 Identifying client's Objectives
