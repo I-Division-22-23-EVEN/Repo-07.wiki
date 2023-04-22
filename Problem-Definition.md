@@ -1,5 +1,5 @@
 # Need Statement:
-Mechanical automatic counter machine
+There is need to design and develop the mechanical counter machine to show the number as the counting begins.
 ## 1.1 Question and answer
                      Table 1: Questions and answers
 |Sl.No|Questions|Answers|Objective/Function/Constraint|
@@ -17,4 +17,4 @@ Mechanical automatic counter machine
 |11|What should be the weight of the machine?|Light weight|Objective|
 |12|Time to complete the project?|3 months|Constraint|
 |13|How should it look|Aesthetically pleasing|Objective|
-|13|What should be the time interval|2sec|Constraint|
+|14|What should be the time interval|2sec|Constraint|
