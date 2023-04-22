@@ -31,7 +31,10 @@ There is need to design and develop the mechanical counter machine to show the n
 |5|Working|Automatic|
 
 ## 1.3 Identifying client's Objectives
-   Table 3-Objectives identified
+_Step 1:Prepare list of design objectives_
+
+
+         Table 3-Objectives identified
 |Sl.NO|Objectives|
 |-----|----------|
 |1|The machine should be automatic|
@@ -41,5 +44,42 @@ There is need to design and develop the mechanical counter machine to show the n
  
 ### Problem definition version 1.1-
 Design a Automatic counting machine, which should work until turned off, it should be light weight and aesthetically pleasing to look at.
+
+## 1.4 Identify constraints
+_Step 1:Prepare list of design constraints_
+
+
+         Table 4-Identified constraints
+|Sl.No|Constraints|
+|-----|-----------|
+|1|The size of the machine should be 1ft x 1ft x 1ft|
+|2|The budget should be between 3.5k|
+|3|The display colour should be red|
+|4|The number should have 7 segments|
+|5|0 to 9 numbers should be displayed|
+|6|The colour of the machine should be black and white|
+|7|The time taken to complete the project is 3 months|
+|8|The time interval should be 2 sec|
+|9|After 1 cycle there should be an alarm|
+
+### Problem definition version 1.2-
+Design a Automatic counting machine, which should work until turned off, it should be light weight and aesthetically pleasing to look at. The size of the machine should be 1ft x 1ft x 1ft,the budget of building the machine should be 3.5k,the numbers should be displayed in red colour and have 7 segments,0 to 9 numbers should be displayed ,the colour of machine should be black and white,the time interval should be 2 seconds with an alarm after 1 cycle.
+
+## 1.5 Establish functions
+_Step 1:Prepare list of design functions_
+
+        Table 5-Identified functions
+|Sl.no|Functions|
+|-----|---------|
+|1|The machine should notify after 1 iteration|
+|2|The machine should have start and stop button|
+|3|It should have restart button|
+
+### Problem definition version 1.3-
+Design a Automatic counting machine, which should work until turned off, it should be light weight and aesthetically pleasing to look at. The size of the machine should be 1ft x 1ft x 1ft,the budget of building the machine should be 3.5k,the numbers should be displayed in red colour and have 7 segments,0 to 9 numbers should be displayed ,the colour of machine should be black and white, the time interval should be 2 seconds with an alarm after 1 cycle.
+The machine should notify user after 1 iteration, the machine should have start, stop and reset function
+
+
+
 
 
