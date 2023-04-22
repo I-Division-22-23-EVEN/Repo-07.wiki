@@ -6,14 +6,14 @@ Mechanical automatic counter machine
 |-----|---------|-------|-----------------------------|
 |1|What should be the size of the machine?|1ft x 1ft x 1ft|Constraint|
 |2|Should it be automatic or manual?|Automatic|Objective|
-|3|Should it be automatic or manual?|Automatic|Objective|
-|4|Should it be automatic or manual?|Automatic|Objective|
-|5|Should it be automatic or manual?|Automatic|Objective|
-|6|Should it be automatic or manual?|Automatic|Objective|
-|7|Should it be automatic or manual?|Automatic|Objective|
-|8|Should it be automatic or manual?|Automatic|Objective|
-|9|Should it be automatic or manual?|Automatic|Objective|
-|10|Should it be automatic or manual?|Automatic|Objective|
-|11|Should it be automatic or manual?|Automatic|Objective|
-|12|Should it be automatic or manual?|Automatic|Objective|
-|13|Should it be automatic or manual?|Automatic|Objective|
+|3|What ahould be the budget?|within 3.5K|Constraint|
+|4|What should be the display colour?|Red|Constraint|
+|5|How many segmets should the number have?|7 segment|Constraint|
+|6|How many numbers should be displayed?|0-9|Constraint|
+|7|How long it should run?|Till we turn off|Objective|
+|8|Should it notify me after 1 iteration?|Yes|Function|
+|9|What additional features it should have?|Start,Stop,Reset|Function|
+|10|what should be the colour of the machine?|Black and white|Constraint|
+|11|What should be the weight of the machine?|Light weight|Objective|
+|12|Time to complete the project?|3 months|Constraint|
+|13|What should be the time interval|2sec|Constraint|
