@@ -10,7 +10,7 @@ There is need to design and develop the mechanical counter machine to show the n
 |4|What should be the display colour?|Red|Constraint|
 |5|How many segmets should the number have?|7 segments|Constraint|
 |6|How many numbers should be displayed?|0-9|Constraint|
-|7|How long it should run?|Till we turn off|Objective|
+|7|How long it should run?|Until turned off|Objective|
 |8|Should it notify me after 1 iteration?|Yes|Function|
 |9|What additional features it should have?|Start,Stop,Reset|Function|
 |10|what should be the colour of the machine?|Black and white|Constraint|
