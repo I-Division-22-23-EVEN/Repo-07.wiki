@@ -16,4 +16,5 @@ Mechanical automatic counter machine
 |10|what should be the colour of the machine?|Black and white|Constraint|
 |11|What should be the weight of the machine?|Light weight|Objective|
 |12|Time to complete the project?|3 months|Constraint|
+|13|How should it look|Aesthetically pleasing|Objective|
 |13|What should be the time interval|2sec|Constraint|
