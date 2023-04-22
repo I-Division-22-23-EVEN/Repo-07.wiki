@@ -5,7 +5,7 @@
 |2|Harshit Kadam|1. https://www.youtube.com/watch?v=rjWfIiaOFR4|Carry gear mechanism used in mechanical counters|
 |||2. https://www.youtube.com/watch?v=la30_i-NDFM&ab_channel=TheQ|Mechanical 7 Segment Display from Cardboard|
 |3|Sindhu S Hurakadli|https://youtu.be/ok98qEnYNEs| 4-Digit Hand Tally Counter|
-|3|Sindhu S Hurakadli|https://pin.it/6eFPjMG|YUCHENGTECH Automatic Seed Counting Machine LED Counter for Various Shapes S/M/L Seeds (Sly-C, 220V)|
+|3|Sindhu S Hurakadli|https://youtu.be/5t7W21fUVnQ|Mechanical Industrial Counter-6 Digit MSJL1146|
 |4|Swaroop N Udasi|https://youtu.be/f9Av35Q009Q|Automatic pill counter machine prototype|
 |4|Swaroop N Udasi|https://www.robrosystems.com/solutions/kiara-counting-systems|Automatic counting machine using cameras(vision)|
 |5|Praveen Mudagannavar|https://youtu.be/my49DhqXRQE|Fastest Cardboard Coin Counter|
