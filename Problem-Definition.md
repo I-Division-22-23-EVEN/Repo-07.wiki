@@ -18,4 +18,4 @@ There is need to design and develop the mechanical counter machine to show the n
 |12|Time to complete the project?|3 months|Constraint|
 |13|How should it look|Aesthetically pleasing|Objective|
 |14|What should be the time interval|2sec|Constraint|
-|15|-----|After 1 cycle there should be alarm|Constraint|
+|15|Should this machine have an alarm option?|After 1 cycle there should be alarm|Constraint|
