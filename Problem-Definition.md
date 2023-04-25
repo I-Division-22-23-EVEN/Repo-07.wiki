@@ -28,7 +28,6 @@ There is need to design and develop the mechanical counter machine to show the n
 |2|Cost|Machine should be built with minimum budget|
 |3|Notify after one cycle|Alarm|
 |4|Working time|Should work for 3 hours|
-|5|Working|Automatic|
 
 ## 1.3 Identifying client's Objectives
 _Step 1:Prepare list of design objectives_
@@ -72,7 +71,7 @@ _Step 1:Prepare list of design functions_
 |Sl.no|Functions|
 |-----|---------|
 |1|The machine should notify after 1 iteration|
-|2|The machine should have start and stop button|
+|2|The machine should have start and stop function|
 |3|It should have restart button|
 |4|The machine should count the numbers|
 
