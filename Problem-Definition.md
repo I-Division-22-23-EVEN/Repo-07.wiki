@@ -8,9 +8,9 @@ There is need to design and develop the mechanical counter machine to show the n
 |2|Should it be automatic or manual?|Automatic|Objective|
 |3|What should be the budget?|within 3.5K|Constraint|
 |4|What should be the display colour?|Red|Constraint|
-|5|How many segmets should the number have?|7 segments|Constraint|
+|5|How do you want to design mechanical counter system?|7 segments|Constraint/Objective|
 |6|How many numbers should be displayed?|0-9|Constraint|
-|7|How long it should run?|Until turned off|Objective|
+|7|How long it should run?|3 hours|Constraint|
 |8|Should it notify me after 1 iteration?|Yes|Function|
 |9|What additional features it should have?|Start,Stop,Reset|Function|
 |10|what should be the colour of the machine?|Black and white|Constraint|
@@ -19,7 +19,7 @@ There is need to design and develop the mechanical counter machine to show the n
 |13|How should it look|Aesthetically pleasing|Objective|
 |14|What should be the time interval|2sec|Constraint|
 |15|After how many cycles there should be an alarm?| 1 cycle |Constraint|
-
+|16|what does the mechanical counter system do|count|Function|
 ## 1.2 Basic survey requirements
            Table 2-Observation from literature survey
 |Sl.No|Observations from servey|Requirements|
@@ -38,9 +38,8 @@ _Step 1:Prepare list of design objectives_
 |Sl.NO|Objectives|
 |-----|----------|
 |1|The machine should be automatic|
-|2|The machine should work until it is turned off|
-|3|The machine should be light weight|
-|4|The machine should look aesthetically pleasing|
+|2|The machine should be light weight|
+|3|The machine should look aesthetically pleasing|
  
 ### Problem definition version 1.1-
 Design a Automatic counting machine, which should work until turned off, it should be light weight and aesthetically pleasing to look at.
@@ -61,6 +60,7 @@ _Step 1:Prepare list of design constraints_
 |7|The time taken to complete the project is 3 months|
 |8|The time interval should be 2 sec|
 |9|After 1 cycle there should be an alarm|
+|10|The machine should run for 3 hours|
 
 ### Problem definition version 1.2-
 Design a Automatic counting machine, which should work until turned off, it should be light weight and aesthetically pleasing to look at. The size of the machine should be 1ft x 1ft x 1ft,the budget of building the machine should be 3.5k,the numbers should be displayed in red colour and have 7 segments,0 to 9 numbers should be displayed ,the colour of machine should be black and white,the time interval should be 2 seconds with an alarm after 1 cycle.
@@ -74,6 +74,7 @@ _Step 1:Prepare list of design functions_
 |1|The machine should notify after 1 iteration|
 |2|The machine should have start and stop button|
 |3|It should have restart button|
+|4|The machine should count the numbers|
 
 ### Problem definition version 1.3-
 Design a Automatic counting machine, which should work until turned off, it should be light weight and aesthetically pleasing to look at. The size of the machine should be 1ft x 1ft x 1ft,the budget of building the machine should be 3.5k,the numbers should be displayed in red colour and have 7 segments,0 to 9 numbers should be displayed ,the colour of machine should be black and white, the time interval should be 2 seconds with an alarm after 1 cycle.
