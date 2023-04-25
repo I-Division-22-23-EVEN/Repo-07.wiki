@@ -1,7 +1,7 @@
 |Sl.No|Name|Links|Brief Description|
 |-----|----|-----|-----------------|
 |1|V S Nandana|https://youtu.be/_0bj6JidT74|Mechanical 2 digit counting machine made from cardboard|
-|1|V S Nandana|https://youtu.be/K1fb4CndC5k|Portable counter for Wending machines|
+|1|V S Nandana|https://youtu.be/K1fb4CndC5k|Portable counter for Winding machines|
 |2|Harshit Kadam|1. https://www.youtube.com/watch?v=rjWfIiaOFR4|Carry gear mechanism used in mechanical counters|
 |||2. https://www.youtube.com/watch?v=la30_i-NDFM&ab_channel=TheQ|Mechanical 7 Segment Display from Cardboard|
 |3|Sindhu S Hurakadli|https://youtu.be/ok98qEnYNEs| 4-Digit Hand Tally Counter|
