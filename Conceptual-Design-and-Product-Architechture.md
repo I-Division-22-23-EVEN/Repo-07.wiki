@@ -12,6 +12,7 @@
 |8|Should display from 0 to 9|
 |9|The numbers should be displayed in seven segment|
 |10|Forming the digit|
-|11|holding the digit|
-|12|moving the digit|
+|11|Holding the digit|
+|5|Forming the digit|
 |13|It should have time gap of 2 seconds between|
+|5|Casing carrying the components|
